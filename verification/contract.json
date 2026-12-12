@@ -1,0 +1,8 @@
+{
+  "scope": "同步 TCP 建连、读写超时、半关闭和幂等回收。",
+  "domain": "端口和超时边界组合，模型只枚举建连前校验，端到端使用本机 TCP。",
+  "mutant": [
+    "    if p.id > 0 || host.len == 0 || contains(host, 0) || port <= 0 || port > 65535 || ms < 1 || ms > 2147483647 { return false; } return true;",
+    "    if p.id > 0 || host.len == 0 || contains(host, 0) || port <= 0 || port >= 65535 || ms < 1 || ms > 2147483647 { return false; } return true;"
+  ]
+}
